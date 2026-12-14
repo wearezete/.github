@@ -1,3 +1,16 @@
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./assets/zete-dark.png">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./assets/zete-light.png">
+  <img
+    alt="ZETE"
+    src="./assets/zete-light.png"
+    width="180">
+</picture>
+
 # We are ZETE.
 
 **Building technology to solve real-world problems.**
